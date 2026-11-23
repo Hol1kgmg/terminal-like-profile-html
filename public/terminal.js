@@ -15,7 +15,7 @@ var typingPrompt = document.getElementById("tp-typing-prompt");
 var typingText   = document.getElementById("tp-typing-text");
 var page        = document.querySelector(".tp-page");
 var exitOverlay = document.getElementById("tp-exit-overlay");
-var HOST = PROFILE.nameEn + "@profile ~ % ";
+var HOST = "~/" + PROFILE.nameEn + " ❯ ";
 document.getElementById("tp-prompt-label").textContent = HOST;
 
 // ── 出力API ──

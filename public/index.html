@@ -25,8 +25,15 @@
             <span class="tp-dot tp-dot-r"></span>
             <span class="tp-dot tp-dot-y"></span>
             <span class="tp-dot tp-dot-g"></span>
-            <span class="tp-bartitle">bash — 80×32</span>
+            <span class="tp-tab">
+              <span class="tp-tab-name">profile</span>
+              <span class="tp-tab-sub">~/profile · 2 panes</span>
+            </span>
+            <span class="tp-pill tp-clock" id="tp-clock"></span>
           </div>
+          <div class="tp-panes">
+          <div class="tp-pane tp-pane-main">
+          <span class="tp-pill tp-pane-pill">~/profile <kbd>⌥1</kbd></span>
           <div class="tp-scroll-area" id="tp-scroll-area">
             <div class="tp-screen" id="tp-screen"></div>
             <div class="tp-typing-row" id="tp-typing-row" style="display: none">
@@ -50,6 +57,13 @@
               </div>
             </div>
           </div>
+          </div><!-- /.tp-pane-main -->
+          <!-- GitHub ペイン: github.js が公開 API から取得して描画する -->
+          <section class="tp-pane tp-pane-gh" tabindex="0" aria-label="GitHub">
+            <span class="tp-pill tp-pane-pill">~/github <kbd>⌥2</kbd></span>
+            <div class="tp-scroll-area tp-screen" id="tp-gh"></div>
+          </section>
+          </div><!-- /.tp-panes -->
         </div>
       </div><!-- /.tp-block -->
     </div><!-- /.tp-page -->
@@ -71,5 +85,6 @@
     <script src="commands.js"></script>
     <script src="game.js"></script>
     <script src="terminal.js"></script>
+    <script src="github.js"></script>
   </body>
 </html>
